@@ -46,7 +46,6 @@ Setiap proyek harus mempunyai karakteristik berikut:
 - Konsistensi desain dari awal hingga akhir.
 
 Hindari:
-
 - Karakter berbentuk 2D.
 - Karakter yang hanya tersusun dari bentuk primitif tanpa desain yang matang.
 - Perubahan wajah atau pakaian secara acak.
