@@ -741,5 +741,3 @@ MEMBUTUHKAN TINDAKAN PENGGUNA
 Jangan pernah menandai pekerjaan selesai hanya berdasarkan rencana atau niat.
 
 ---
-
-AKHIR DARI SKILL
